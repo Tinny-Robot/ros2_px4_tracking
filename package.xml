@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd"
+            schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>ros2_px4_tracking</name>
+  <version>0.0.1</version>
+  <description>Vision-based target tracking for PX4 using ROS2: YOLO + Kalman + TF2 + SITL/real flight</description>
+
+  <maintainer email="handanfoun@gmail.com">Handan Nathaniel</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- ROS2 ecosystems -->
+  <depend>rclcpp</depend>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>tf2_ros</depend>
+
+  <!-- MAVROS2 / PX4 interface -->
+  <depend>mavros_msgs</depend>
+  <depend>mavros</depend>
+
+  <!-- Vision / YOLO integration -->
+  <depend>yolo_ros</depend>
+
+  <!-- AprilTag optional if you keep tag-based fallback -->
+  <depend>apriltag</depend>
+  <depend>apriltag_msgs</depend>
+
+  <!-- Kalman filter / state estimation -->
+  <depend>eigen3_cmake_module</depend>
+
+  <!-- IDL & code generation -->
+  <build_depend>rosidl_default_generators</build_depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+  <!-- Tests / linting -->
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

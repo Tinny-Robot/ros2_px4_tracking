@@ -1,0 +1,20 @@
+/**:
+  ros__parameters:
+    image_transport: "raw"
+    family: "36h11"
+    size: 0.162
+    max_hamming: 0
+    z_up: true
+
+    # See "AprilTags 2: Efficient and robust fiducial detection" for details on these parameters
+    detector:
+      threads: 1
+      decimate: 2.0
+      blur: 0.0
+      refine: true
+      sharpening: 0.25
+      debug: false
+
+    tag_ids: [0]
+    tag_frames: [tag_0]
+    tag_sizes: [0.162]
